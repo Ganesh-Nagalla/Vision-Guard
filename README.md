@@ -31,7 +31,7 @@ If you're interested in the geeky details, here's what makes the app tick:
 Want to try it out on your own device?
 1. Clone it down:
    ```bash
-   git clone https://github.com/Dileep-Radi/VisionGuard.git
+   git clone https://github.com/Ganesh-Nagalla/Vision-Guard.git
    ```
 2. Open it up in Android Studio.
 3. Let Gradle do its thing and sync the dependencies.
